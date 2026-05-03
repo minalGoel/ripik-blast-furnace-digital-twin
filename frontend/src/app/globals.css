@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-primary: #0A0A0F;
+  --color-bg-secondary: #12121A;
+  --color-bg-tertiary: #1A1A25;
+  --color-bg-elevated: #222230;
+  --color-border-subtle: #2A2A3A;
+  --color-border-default: #3A3A4A;
+  --color-text-primary: #E8E8ED;
+  --color-text-secondary: #9898A8;
+  --color-text-tertiary: #5E5E70;
+  --color-molten-300: #FFD699;
+  --color-molten-500: #FFAA4D;
+  --color-molten-700: #FF7A33;
+  --color-molten-900: #FF4D1A;
+  --color-gas-300: #A3D1FA;
+  --color-gas-500: #6DB5F5;
+  --color-gas-700: #4A9AE8;
+  --color-gas-900: #2D7DD2;
+  --color-stable-300: #7DDFAA;
+  --color-stable-500: #2ECC71;
+  --color-slag-500: #C49A6C;
+  --color-carbon-300: #B794F6;
+  --color-carbon-500: #8B5CF6;
+  --font-data: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2A2A3A #0A0A0F;
+}
+
+body {
+  background: #0A0A0F;
+  color: #E8E8ED;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+
+@keyframes breathe-alert {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(255, 77, 26, 0.1); }
+  50% { box-shadow: 0 0 30px rgba(255, 77, 26, 0.25); }
+}
+
+@keyframes slide-in-right {
+  from { transform: translateX(20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fade-up {
+  from { transform: translateY(8px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-breathe { animation: breathe 3s ease-in-out infinite; }
+.animate-breathe-alert { animation: breathe-alert 1.5s ease-in-out infinite; }
+.animate-glow-pulse { animation: glow-pulse 2s ease-in-out infinite; }
+.animate-slide-in { animation: slide-in-right 200ms ease-out; }
+.animate-fade-up { animation: fade-up 300ms ease-out both; }
+
+.font-data { font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+.font-ui { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+
+/* Recharts customization */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #2A2A3A;
+  stroke-dasharray: 3 3;
+}
+.recharts-text { fill: #5E5E70; font-family: 'Inter', sans-serif; font-size: 11px; }
+.recharts-tooltip-wrapper { outline: none; }

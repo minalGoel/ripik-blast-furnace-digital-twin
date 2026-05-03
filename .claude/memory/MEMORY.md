@@ -1,0 +1,2 @@
+- [User Profile](user_profile.md) — Building BF digital twin, likely connected to Ripik.AI / JSL steel plant
+- [Project Context](project_context.md) — Vibe-coded digital twin for BF2, data spans Jan 2025 - Mar 2026

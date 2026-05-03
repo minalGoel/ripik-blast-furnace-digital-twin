@@ -1,0 +1,489 @@
+{
+  "model_results": {
+    "production": {
+      "model_type": "gradient_boosting",
+      "cv_r2": -0.4914653795612146,
+      "in_sample_r2": 0.9937216887269091,
+      "mae": 20.992240268457046,
+      "rmse": 29.656488146789084,
+      "mape": 0.5028613794329927,
+      "feature_importance": {
+        "PCI Rate (kg/thm)": 0.616183,
+        "Wind Volume (Nm\u00b3/min)": 0.101864,
+        "Purc. Coke Moisture %": 0.025237,
+        "Purc. Coke ASH %": 0.023941,
+        "Coke M40": 0.023075,
+        "Pellet %": 0.017438,
+        "Sinter Al\u2082O\u2083 %": 0.016113,
+        "JSPL Coke ASH %": 0.015698,
+        "Iron Ore Al\u2082O\u2083 %": 0.015194,
+        "JSPL Coke FC %": 0.015093,
+        "Purc. Coke MPS (mm)": 0.013573,
+        "JSPL Coke Moisture %": 0.012837,
+        "Sinter %": 0.011875,
+        "Sinter SiO\u2082 %": 0.011206,
+        "Coke CSR": 0.00883,
+        "Pellet Moisture %": 0.008079,
+        "Iron Ore SiO\u2082 %": 0.006748,
+        "Pellet SiO\u2082 %": 0.006598,
+        "Coke M10": 0.005895,
+        "Sinter Fe(T) %": 0.005272,
+        "Pellet Al\u2082O\u2083 %": 0.005224,
+        "Sinter Basicity (B2)": 0.005082,
+        "Coke CRI": 0.00467,
+        "Sinter MPS (mm)": 0.004589,
+        "Pellet Fe(T) %": 0.004443,
+        "JSPL Coke MPS (mm)": 0.004152,
+        "Iron Ore Fe(T) %": 0.004019,
+        "Iron Ore %": 0.00376,
+        "Purc. Coke FC %": 0.00188,
+        "Pellet MPS (mm)": 0.001431
+      },
+      "target_stats": {
+        "mean": 4174.558064516129,
+        "std": 374.8865910705884,
+        "min": 1700.0,
+        "max": 4608.0
+      }
+    },
+    "fuel_rate": {
+      "model_type": "random_forest",
+      "cv_r2": -0.3290408193187216,
+      "in_sample_r2": 0.7953979023670331,
+      "mae": 5.591771781614763,
+      "rmse": 9.465745382244137,
+      "mape": 1.0050779242597119,
+      "feature_importance": {
+        "PCI Rate (kg/thm)": 0.634886,
+        "Wind Volume (Nm\u00b3/min)": 0.070992,
+        "Purc. Coke Moisture %": 0.042178,
+        "Coke CSR": 0.018477,
+        "Iron Ore SiO\u2082 %": 0.015137,
+        "Pellet %": 0.014826,
+        "JSPL Coke Moisture %": 0.014575,
+        "Purc. Coke MPS (mm)": 0.014109,
+        "Pellet SiO\u2082 %": 0.011997,
+        "Purc. Coke ASH %": 0.011589,
+        "Iron Ore Fe(T) %": 0.011567,
+        "Purc. Coke FC %": 0.009857,
+        "Sinter Fe(T) %": 0.008851,
+        "Pellet MPS (mm)": 0.008592,
+        "Pellet Al\u2082O\u2083 %": 0.008428,
+        "Pellet Fe(T) %": 0.008322,
+        "Sinter Basicity (B2)": 0.008293,
+        "Sinter SiO\u2082 %": 0.008129,
+        "Pellet Moisture %": 0.007987,
+        "Coke M40": 0.0079,
+        "Coke CRI": 0.007588,
+        "Coke M10": 0.007581,
+        "JSPL Coke ASH %": 0.007175,
+        "JSPL Coke FC %": 0.007042,
+        "Sinter Al\u2082O\u2083 %": 0.006902,
+        "Iron Ore Al\u2082O\u2083 %": 0.00612,
+        "Sinter MPS (mm)": 0.005844,
+        "Sinter %": 0.005112,
+        "Iron Ore %": 0.005103,
+        "JSPL Coke MPS (mm)": 0.004841
+      },
+      "target_stats": {
+        "mean": 556.3520645161291,
+        "std": 20.96048775331017,
+        "min": 532.16,
+        "max": 727.97
+      }
+    },
+    "coke_rate": {
+      "model_type": "gradient_boosting",
+      "cv_r2": -0.4026070574668935,
+      "in_sample_r2": 0.9933439982756751,
+      "mae": 2.47624630836403,
+      "rmse": 3.791805693413941,
+      "mape": 0.6784210079897606,
+      "feature_importance": {
+        "PCI Rate (kg/thm)": 0.818502,
+        "Wind Volume (Nm\u00b3/min)": 0.073707,
+        "Pellet %": 0.018622,
+        "JSPL Coke Moisture %": 0.005829,
+        "Purc. Coke MPS (mm)": 0.005719,
+        "Coke M40": 0.005377,
+        "JSPL Coke ASH %": 0.005349,
+        "Sinter SiO\u2082 %": 0.004936,
+        "Coke CSR": 0.004468,
+        "Sinter Al\u2082O\u2083 %": 0.004413,
+        "Pellet Moisture %": 0.00376,
+        "Sinter Basicity (B2)": 0.003456,
+        "Coke CRI": 0.003439,
+        "Purc. Coke FC %": 0.003343,
+        "Purc. Coke Moisture %": 0.003338,
+        "Iron Ore Fe(T) %": 0.003271,
+        "Pellet Al\u2082O\u2083 %": 0.003241,
+        "Purc. Coke ASH %": 0.003229,
+        "Pellet MPS (mm)": 0.00318,
+        "Iron Ore %": 0.002929,
+        "Sinter Fe(T) %": 0.002453,
+        "Iron Ore Al\u2082O\u2083 %": 0.002453,
+        "Iron Ore SiO\u2082 %": 0.002347,
+        "Pellet SiO\u2082 %": 0.002229,
+        "Sinter MPS (mm)": 0.002083,
+        "Sinter %": 0.001861,
+        "JSPL Coke FC %": 0.001846,
+        "Pellet Fe(T) %": 0.00169,
+        "JSPL Coke MPS (mm)": 0.001562,
+        "Coke M10": 0.001366
+      },
+      "target_stats": {
+        "mean": 365.00141935483873,
+        "std": 46.55228131588763,
+        "min": 309.71,
+        "max": 712.06
+      }
+    }
+  },
+  "feature_metadata": {
+    "leading_features": [
+      "Sinter Fe(T) %",
+      "Sinter SiO\u2082 %",
+      "Sinter Al\u2082O\u2083 %",
+      "Sinter Basicity (B2)",
+      "Sinter MPS (mm)",
+      "JSPL Coke ASH %",
+      "JSPL Coke FC %",
+      "JSPL Coke MPS (mm)",
+      "JSPL Coke Moisture %",
+      "Purc. Coke ASH %",
+      "Purc. Coke FC %",
+      "Purc. Coke MPS (mm)",
+      "Purc. Coke Moisture %",
+      "Pellet Fe(T) %",
+      "Pellet SiO\u2082 %",
+      "Pellet Al\u2082O\u2083 %",
+      "Pellet MPS (mm)",
+      "Pellet Moisture %",
+      "Iron Ore Fe(T) %",
+      "Iron Ore SiO\u2082 %",
+      "Iron Ore Al\u2082O\u2083 %",
+      "Coke M40",
+      "Coke M10",
+      "Coke CSR",
+      "Coke CRI"
+    ],
+    "controllable_features": [
+      "Iron Ore %",
+      "Sinter %",
+      "Pellet %",
+      "Wind Volume (Nm\u00b3/min)",
+      "PCI Rate (kg/thm)"
+    ],
+    "all_features": [
+      "Sinter Fe(T) %",
+      "Sinter SiO\u2082 %",
+      "Sinter Al\u2082O\u2083 %",
+      "Sinter Basicity (B2)",
+      "Sinter MPS (mm)",
+      "JSPL Coke ASH %",
+      "JSPL Coke FC %",
+      "JSPL Coke MPS (mm)",
+      "JSPL Coke Moisture %",
+      "Purc. Coke ASH %",
+      "Purc. Coke FC %",
+      "Purc. Coke MPS (mm)",
+      "Purc. Coke Moisture %",
+      "Pellet Fe(T) %",
+      "Pellet SiO\u2082 %",
+      "Pellet Al\u2082O\u2083 %",
+      "Pellet MPS (mm)",
+      "Pellet Moisture %",
+      "Iron Ore Fe(T) %",
+      "Iron Ore SiO\u2082 %",
+      "Iron Ore Al\u2082O\u2083 %",
+      "Coke M40",
+      "Coke M10",
+      "Coke CSR",
+      "Coke CRI",
+      "Iron Ore %",
+      "Sinter %",
+      "Pellet %",
+      "Wind Volume (Nm\u00b3/min)",
+      "PCI Rate (kg/thm)"
+    ],
+    "feature_stats": {
+      "Sinter Fe(T) %": {
+        "mean": 52.53561290322581,
+        "std": 0.6751175938521831,
+        "min": 50.94,
+        "max": 54.02,
+        "q25": 52.04,
+        "q75": 53.08,
+        "is_controllable": false
+      },
+      "Sinter SiO\u2082 %": {
+        "mean": 6.250129032258064,
+        "std": 0.26284474873501235,
+        "min": 5.56,
+        "max": 6.8,
+        "q25": 6.045,
+        "q75": 6.44,
+        "is_controllable": false
+      },
+      "Sinter Al\u2082O\u2083 %": {
+        "mean": 3.2035483870967747,
+        "std": 0.1258639628063269,
+        "min": 3.0,
+        "max": 3.76,
+        "q25": 3.1,
+        "q75": 3.3,
+        "is_controllable": false
+      },
+      "Sinter Basicity (B2)": {
+        "mean": 2.0356774193548386,
+        "std": 0.054896423269800564,
+        "min": 1.93,
+        "max": 2.21,
+        "q25": 2.0,
+        "q75": 2.07,
+        "is_controllable": false
+      },
+      "Sinter MPS (mm)": {
+        "mean": 16.33067741935484,
+        "std": 0.3194430719040459,
+        "min": 15.34,
+        "max": 17.22,
+        "q25": 16.1,
+        "q75": 16.55,
+        "is_controllable": false
+      },
+      "JSPL Coke ASH %": {
+        "mean": 13.14577419354839,
+        "std": 0.6443555376333762,
+        "min": 11.86,
+        "max": 14.7,
+        "q25": 12.692499999999999,
+        "q75": 13.62,
+        "is_controllable": false
+      },
+      "JSPL Coke FC %": {
+        "mean": 86.06303225806452,
+        "std": 0.6459140926913425,
+        "min": 84.49,
+        "max": 87.37,
+        "q25": 85.59,
+        "q75": 86.52,
+        "is_controllable": false
+      },
+      "JSPL Coke MPS (mm)": {
+        "mean": 52.29870967741935,
+        "std": 1.4023010838188448,
+        "min": 48.27,
+        "max": 56.68,
+        "q25": 51.45,
+        "q75": 52.56,
+        "is_controllable": false
+      },
+      "JSPL Coke Moisture %": {
+        "mean": 3.7055806451612896,
+        "std": 0.5082288729759883,
+        "min": 2.8,
+        "max": 5.69,
+        "q25": 3.3425,
+        "q75": 3.935,
+        "is_controllable": false
+      },
+      "Purc. Coke ASH %": {
+        "mean": 13.221032258064515,
+        "std": 0.49454064750077253,
+        "min": 12.34,
+        "max": 14.1,
+        "q25": 12.7925,
+        "q75": 13.72,
+        "is_controllable": false
+      },
+      "Purc. Coke FC %": {
+        "mean": 85.94041935483871,
+        "std": 0.49662304759657844,
+        "min": 85.06,
+        "max": 86.82,
+        "q25": 85.4325,
+        "q75": 86.36,
+        "is_controllable": false
+      },
+      "Purc. Coke MPS (mm)": {
+        "mean": 46.53525806451613,
+        "std": 0.9274466101833455,
+        "min": 43.38,
+        "max": 50.48,
+        "q25": 45.995000000000005,
+        "q75": 46.974999999999994,
+        "is_controllable": false
+      },
+      "Purc. Coke Moisture %": {
+        "mean": 4.535677419354839,
+        "std": 1.8414313130600983,
+        "min": 2.38,
+        "max": 9.49,
+        "q25": 2.85,
+        "q75": 5.9625,
+        "is_controllable": false
+      },
+      "Pellet Fe(T) %": {
+        "mean": 62.746161290322576,
+        "std": 0.6354519120101018,
+        "min": 60.84,
+        "max": 65.3,
+        "q25": 62.69,
+        "q75": 63.1,
+        "is_controllable": false
+      },
+      "Pellet SiO\u2082 %": {
+        "mean": 4.545774193548387,
+        "std": 0.4908831094706631,
+        "min": 3.72,
+        "max": 5.88,
+        "q25": 4.2,
+        "q75": 4.9175,
+        "is_controllable": false
+      },
+      "Pellet Al\u2082O\u2083 %": {
+        "mean": 3.4329677419354834,
+        "std": 0.3423924472777013,
+        "min": 2.9,
+        "max": 4.36,
+        "q25": 3.16,
+        "q75": 3.5875,
+        "is_controllable": false
+      },
+      "Pellet MPS (mm)": {
+        "mean": 11.578677419354838,
+        "std": 0.12757075252371758,
+        "min": 11.13,
+        "max": 12.06,
+        "q25": 11.5025,
+        "q75": 11.66,
+        "is_controllable": false
+      },
+      "Pellet Moisture %": {
+        "mean": 1.9763548387096777,
+        "std": 0.7016051429362773,
+        "min": 0.66,
+        "max": 4.66,
+        "q25": 1.545,
+        "q75": 2.29,
+        "is_controllable": false
+      },
+      "Iron Ore Fe(T) %": {
+        "mean": 64.50758064516128,
+        "std": 1.6062345013759936,
+        "min": 61.44,
+        "max": 66.2,
+        "q25": 62.652499999999996,
+        "q75": 65.94,
+        "is_controllable": false
+      },
+      "Iron Ore SiO\u2082 %": {
+        "mean": 2.4179032258064517,
+        "std": 1.09718518510335,
+        "min": 0.7,
+        "max": 4.68,
+        "q25": 1.7,
+        "q75": 3.54,
+        "is_controllable": false
+      },
+      "Iron Ore Al\u2082O\u2083 %": {
+        "mean": 2.0024516129032257,
+        "std": 0.575100770047619,
+        "min": 0.7,
+        "max": 2.91,
+        "q25": 1.7,
+        "q75": 2.58,
+        "is_controllable": false
+      },
+      "Coke M40": {
+        "mean": 85.76803225806452,
+        "std": 1.1454292163075535,
+        "min": 82.17,
+        "max": 88.15,
+        "q25": 84.73,
+        "q75": 86.83,
+        "is_controllable": false
+      },
+      "Coke M10": {
+        "mean": 6.267741935483871,
+        "std": 0.37973683339520603,
+        "min": 5.42,
+        "max": 8.25,
+        "q25": 6.04,
+        "q75": 6.49,
+        "is_controllable": false
+      },
+      "Coke CSR": {
+        "mean": 66.90080645161291,
+        "std": 1.0148717750037892,
+        "min": 58.12,
+        "max": 68.95,
+        "q25": 66.5925,
+        "q75": 67.44,
+        "is_controllable": false
+      },
+      "Coke CRI": {
+        "mean": 23.436032258064515,
+        "std": 0.684451022966249,
+        "min": 21.3,
+        "max": 26.68,
+        "q25": 22.97,
+        "q75": 23.7575,
+        "is_controllable": false
+      },
+      "Iron Ore %": {
+        "mean": 7.500967741935483,
+        "std": 3.073983168989039,
+        "min": 0.0,
+        "max": 18.69,
+        "q25": 5.6049999999999995,
+        "q75": 9.11,
+        "is_controllable": true
+      },
+      "Sinter %": {
+        "mean": 59.59603225806452,
+        "std": 2.686032082546784,
+        "min": 50.17,
+        "max": 65.94,
+        "q25": 58.31,
+        "q75": 60.8325,
+        "is_controllable": true
+      },
+      "Pellet %": {
+        "mean": 32.548741935483875,
+        "std": 4.2940031221979895,
+        "min": 19.36,
+        "max": 43.09,
+        "q25": 30.4725,
+        "q75": 35.057500000000005,
+        "is_controllable": true
+      },
+      "Wind Volume (Nm\u00b3/min)": {
+        "mean": 2783.0129032258064,
+        "std": 93.97548307259967,
+        "min": 1884.0,
+        "max": 2988.0,
+        "q25": 2759.25,
+        "q75": 2832.0,
+        "is_controllable": true
+      },
+      "PCI Rate (kg/thm)": {
+        "mean": 178.78106451612905,
+        "std": 29.9753827233832,
+        "min": 0.0,
+        "max": 214.36,
+        "q25": 172.645,
+        "q75": 194.4925,
+        "is_controllable": true
+      }
+    }
+  },
+  "data_info": {
+    "n_samples": 310,
+    "date_range": [
+      "2025-01-01 00:00:00",
+      "2025-12-31 00:00:00"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+# Data files
+Data/
+
+# OS
+.DS_Store
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+.next/
+dist/
+build/
